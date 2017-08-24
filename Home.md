@@ -10,7 +10,7 @@ For a description of the different tetrad types, see here:
 > Berchowitz LE, Copenhaver GP (2008) Fluorescent Arabidopsis tetrads: A visual assay for quickly developing large crossover and crossover interference datasets. Nature Protocols 3(1): 41-50. doi:10.1038/nprot.2007.491
 
 ## Using the program
-[Screenshot of program](https://github.com/jmodlis/TetradAnalysis/blob/master/images/Screen%20Shot%202017-08-24%20at%204.07.44%20PM.png)
+[](https://github.com/jmodlis/TetradAnalysis/blob/master/images/Screen%20Shot.png)
 
 ## Output
 The program outputs a text file of the raw data, with the following information on each line:
