@@ -10,7 +10,7 @@ For a description of the different tetrad types, see here:
 > Berchowitz LE, Copenhaver GP (2008) Fluorescent Arabidopsis tetrads: A visual assay for quickly developing large crossover and crossover interference datasets. Nature Protocols 3(1): 41-50. doi:10.1038/nprot.2007.491
 
 ## Using the program
-[Screenshot of program](TetradAnalysis/images/Screen Shot 2017-08-24 at 4.07.44 PM.png)
+[Screenshot of program](https://github.com/jmodlis/TetradAnalysis/blob/master/images/Screen%20Shot%202017-08-24%20at%204.07.44%20PM.png)
 
 ## Output
 The program outputs a text file of the raw data, with the following information on each line:
@@ -19,4 +19,3 @@ The program outputs a text file of the raw data, with the following information 
 1. *Temperature* - the temperature in which the plants were grown. Under normal conditions, this parameter will not vary.
 1. *Tetrad number* - this number is useful for record-keeping when image files for each tetrad/sample are available
 1. *Tetrad type* (A-L) - these tetrad types are explained in Berchowitz *et al.* 2008 (see above).
-
