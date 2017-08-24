@@ -1,7 +1,7 @@
 # TetradAnalysis
 
 ## Background
-This program is intended to be used as a tool to aid in counting pollen tetrads in three color fluorescent intervals (fluorescent tagged lines, or FTLs).  The user is expected to either have 1) image data in three colors (e.g., CFP, YFP, and dsRED) or 2) a slide with three-color pollen tetrads on a epifluorescence microscope.
+This program is intended to be used as a tool to aid in counting pollen tetrads in three color fluorescent intervals (fluorescent tagged lines, or FTLs).  The user is expected to either have 1) image data in three colors (e.g., CFP, YFP, and dsRED) or 2) a slide with three-color pollen tetrads on an epifluorescence microscope.
 
 For the original description of the FTLs, see here:
 > Francis KE, Lam SY, Harrison BD, Bey AL, Berchowitz LE and Copenhaver GP (2007) Pollen Tetrad-based Visual Assay for Meiotic Recombination in Arabidopsis. Proc. Natl. Acad. Sci.104: 3913-3918. doi:10.1073/pnas.0608936104
@@ -10,3 +10,9 @@ For a description of the different tetrad types, see here:
 > Berchowitz LE, Copenhaver GP (2008) Fluorescent Arabidopsis tetrads: A visual assay for quickly developing large crossover and crossover interference datasets. Nature Protocols 3(1): 41-50. doi:10.1038/nprot.2007.491
 
 ## Output
+The program outputs a text file of the raw data, with the following information on each line:
+1. *Date* - good for if the user would like to analyze data from different days separately.
+1. *Sample ID* - should be something unique for each sample
+1. *Temperature* - useful for temperature experiments, although this parameter may not vary
+1. *Tetrad number* - this number is useful for record-keeping when image files for each tetrad/sample are available
+1. *Tetrad type* (A-L) - these tetrad types are explain in Berchowitz *et al.* 2008 (see above).
