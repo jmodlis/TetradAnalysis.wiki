@@ -10,11 +10,11 @@ For a description of the different tetrad types, see here:
 > Berchowitz LE, Copenhaver GP (2008) Fluorescent Arabidopsis tetrads: A visual assay for quickly developing large crossover and crossover interference datasets. Nature Protocols 3(1): 41-50. doi:10.1038/nprot.2007.491
 
 ## Using the program
-1. After clicking on the jar file, the gui will appear.  The program allows the user to record the tetrad type of each tetrad viewed, creating a raw data file of tetrad types and other sample information.
+1. After clicking on the jar file, the gui will appear.  The program allows the user to record the tetrad type of each tetrad viewed, creating a raw data file of tetrad types and other sample information for each tetrad that was analyzed.
 
 1. The filename is the name of the output file, which will be written to the same directory that the jar file is in.
 
-1. Date, Sample name, temperature, and tetrad number should be filled in.  
+1. Date, sample name, temperature, and tetrad number should be filled in.  
 
 1. For the FTL marker order, indicate the order of fluorescent proteins on the chromosome, going from the left to right (or top to bottom) on the chromosome.  It is very important that this order is correct -- without this information, the program will not output the correct tetrad type.
 
