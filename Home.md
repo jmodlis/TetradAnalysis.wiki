@@ -10,19 +10,19 @@ For a description of the different tetrad types, see here:
 > Berchowitz LE, Copenhaver GP (2008) Fluorescent Arabidopsis tetrads: A visual assay for quickly developing large crossover and crossover interference datasets. Nature Protocols 3(1): 41-50. doi:10.1038/nprot.2007.491
 
 ## Using the program
-After clicking on the jar file, the gui will appear.  The program allows the user to record the tetrad type of each tetrad viewed, and will output the tetrad type  of the pr
+1. After clicking on the jar file, the gui will appear.  The program allows the user to record the tetrad type of each tetrad viewed, creating a raw data file of tetrad types and other sample information.
 
-The filename will be the name of the output file, which will be written to the same directory that the jar file is in.
+1. The filename is the name of the output file, which will be written to the same directory that the jar file is in.
 
-Date, Sample name, temperature, and tetrad number should be filled in.  
+1. Date, Sample name, temperature, and tetrad number should be filled in.  
 
-For the FTL marker order, indicate the order of fluorescent proteins on the chromosome, going from the left to right (or top to bottom) on the chromosome.  It is very important that this order is correct -- without this information, the program will not output the correct tetrad type.
+1. For the FTL marker order, indicate the order of fluorescent proteins on the chromosome, going from the left to right (or top to bottom) on the chromosome.  It is very important that this order is correct -- without this information, the program will not output the correct tetrad type.
 
-For the tetrad type, the user should either chose a tetrad type from the drop-down box or click on the boxes to indicate which pollen grains are fluorescing for each fluorescent protein.  If the user choses something other than "none selected" from the drop-down box, the program will default to what is chosen in the drop down box over the tetrad configuration grid.  The grid is useful for more complicated configuration.  
+1. For the tetrad type, the user should either chose a tetrad type from the drop-down box or click on the boxes to indicate which pollen grains are fluorescing for each fluorescent protein.  If the user choses something other than "none selected" from the drop-down box, the program will default to what is chosen in the drop down box over the tetrad configuration grid.  The grid is useful for more complicated configuration.  
 
-When all of the information is filled out, the user should click on the "Record Data Now!!!" button.  This will write the results to the output file. The tetrad number will be incremented by 1 and all information will remain in the fields.
+1. When all of the information is filled out, the user should click on the "Record Data Now!!!" button.  This will write the results to the output file. The tetrad number will be incremented by 1 and all information will remain in the fields.
 
-The "Reset sample fields" button will clear all fields *except* for the filename.
+1. The "Reset sample fields" button will clear all fields *except* for the filename.
 
 ![Screen shot of gui](https://github.com/jmodlis/TetradAnalysis/blob/master/images/Screen%20Shot.png)
 
