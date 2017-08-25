@@ -20,14 +20,14 @@ For the FTL marker order, indicate the order of fluorescent proteins on the chro
 
 For the tetrad type, the user should either chose a tetrad type from the drop-down box or click on the boxes to indicate which pollen grains are fluorescing for each fluorescent protein.  If the user choses something other than "none selected" from the drop-down box, the program will default to what is chosen in the drop down box over the tetrad configuration grid.  The grid is useful for more complicated configuration.  
 
-When all of the information is filled out, the user should click on the "Record Data Now!!!" button.  This will write the results to a file. The tetrad number will be incremented by 1 and all information will remain in the fields.
+When all of the information is filled out, the user should click on the "Record Data Now!!!" button.  This will write the results to the output file. The tetrad number will be incremented by 1 and all information will remain in the fields.
 
 The "Reset sample fields" button will clear all fields *except* for the filename.
 
 ![Screen shot of gui](https://github.com/jmodlis/TetradAnalysis/blob/master/images/Screen%20Shot.png)
 
 ## Output
-The program outputs a text file of the raw data, with the following information on each line:
+The program outputs a text file of the raw data (specified by filename field), with the following information on each line:
 1. *Date* - useful if the user would like to analyze data from different days separately.
 1. *Sample name* - should be unique for each sample
 1. *Temperature* - the temperature in which the plants were grown. Under normal conditions, this parameter will not vary.
