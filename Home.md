@@ -29,7 +29,7 @@ For a description of the different tetrad types, see here:
 ## Output
 The program outputs a text file of the raw data (specified by filename field), with the following information on each line:
 1. *Date* - useful if the user would like to analyze data from different days separately.
-1. *Sample name* - should be unique for each sample
+1. *Sample name* - should be unique for each sample.
 1. *Temperature* - the temperature in which the plants were grown. Under normal conditions, this parameter will not vary.
-1. *Tetrad number* - this number is useful for record-keeping when image files for each tetrad/sample are available
+1. *Tetrad number* - this number is useful for record-keeping when image files for each tetrad/sample are available.
 1. *Tetrad type* (A-L) - these tetrad types are explained in Berchowitz *et al.* 2008 (see above).
